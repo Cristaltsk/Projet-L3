@@ -1,0 +1,51 @@
+```
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+.env.local
+*.env.*
+
+# Build and distribution artifacts
+build/
+dist/
+*.egg-info/
+
+# Machine learning models and data
+models/*.pkl
+models/*.png
+data/raw/*.csv
+data/raw/*.json
+
+# Jupyter notebooks
+.notebooks/
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+```
